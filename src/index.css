@@ -1,0 +1,169 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, .font-serif-editorial {
+    font-family: 'Newsreader', Georgia, serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 113, 108, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 113, 108, 0.45);
+}
+
+/* Smooth range sliders */
+input[type="range"] {
+  accent-color: #4f46e5;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.4rem 0;
+}
+
+/* Rich text lecture content & WYSIWYG editor styling */
+.rich-lecture-content {
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: #44403c;
+}
+.rich-lecture-content h2 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #1c1917;
+  margin-top: 1.5rem;
+  margin-bottom: 0.65rem;
+}
+.rich-lecture-content h2:first-child {
+  margin-top: 0;
+}
+.rich-lecture-content h3 {
+  font-size: 1.075rem;
+  font-weight: 700;
+  color: #292524;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.rich-lecture-content p {
+  margin-bottom: 0.85rem;
+}
+.rich-lecture-content ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 0.95rem;
+}
+.rich-lecture-content ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 0.95rem;
+}
+.rich-lecture-content li {
+  margin-bottom: 0.35rem;
+}
+.rich-lecture-content blockquote {
+  border-left: 3px solid #6366f1;
+  background: #eef2ff;
+  color: #312e81;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  margin: 1rem 0;
+}
+.rich-lecture-content blockquote p:last-child {
+  margin-bottom: 0;
+}
+.rich-lecture-content code {
+  background: #f5f5f4;
+  border: 1px solid #e7e5e4;
+  border-radius: 0.375rem;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.85em;
+  color: #1c1917;
+}
+.rich-lecture-content pre {
+  background: #1c1917;
+  color: #f5f5f4;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+.rich-lecture-content pre code {
+  background: transparent;
+  border: none;
+  color: inherit;
+  padding: 0;
+}
+.rich-lecture-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.85rem;
+  border: 1px solid #e7e5e4;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.rich-lecture-content th,
+.rich-lecture-content td {
+  border: 1px solid #e7e5e4;
+  padding: 0.55rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+.rich-lecture-content th {
+  background: #fafaf9;
+  font-weight: 600;
+  color: #1c1917;
+}
+.rich-lecture-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  border: 1px solid #e7e5e4;
+  margin: 1rem auto;
+  display: block;
+}
+.rich-lecture-content .rt-math-block {
+  background: #fafaf9;
+  border: 1px solid #e7e5e4;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  margin: 0.9rem 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.rich-lecture-content .rt-math-inline {
+  display: inline-block;
+  padding: 0 0.15rem;
+}
+.rich-editor-surface .rt-math-block,
+.rich-editor-surface .rt-math-inline {
+  cursor: pointer;
+  transition: box-shadow 0.15s ease;
+}
+.rich-editor-surface .rt-math-block:hover,
+.rich-editor-surface .rt-math-inline:hover {
+  box-shadow: 0 0 0 2px #6366f1;
+  border-radius: 0.375rem;
+}
